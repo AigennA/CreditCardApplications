@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CreditCardApplications.Tests/CreditCardApplications.Tests.csproj" />
+  <Project Path="CreditCardApplications/CreditCardApplications.csproj" />
+</Solution>
